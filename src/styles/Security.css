@@ -1,0 +1,50 @@
+.security {
+  padding: 100px 24px;
+  background-color: var(--darkgray);
+}
+
+.security-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.security-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  padding: 32px;
+  transition: border-color 0.3s;
+}
+
+.security-card:hover {
+  border-color: rgba(200, 169, 81, 0.5);
+  border-left-color: var(--gold);
+}
+
+.security-icon {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+  color: var(--gold);
+}
+
+.security-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.security-desc {
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+@media (min-width: 768px) {
+  .security-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
